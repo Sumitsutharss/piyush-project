@@ -245,11 +245,11 @@ html, body {
 }
 
 /* ==========================================================================
-   HEADER COMPONENT (Top Right DRDO Official Logo - LARGE & PROMINENT)
+   HEADER COMPONENT (Top Right DRDO Official Logo - EXTRA LARGE & PROMINENT)
    ========================================================================== */
 .header-container {
-  height: 80px;
-  min-height: 80px;
+  height: 90px;
+  min-height: 90px;
   background: var(--panel-bg);
   border-bottom: 1.5px solid var(--border-color);
   display: flex;
@@ -280,7 +280,7 @@ html, body {
 
 .project-name {
   font-family: var(--font-display);
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 900;
   color: var(--primary-green);
   letter-spacing: 2.5px;
@@ -317,7 +317,7 @@ html, body {
 }
 
 .project-subtitle {
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 600;
   color: var(--text-secondary);
   letter-spacing: 1.5px;
@@ -337,7 +337,7 @@ html, body {
 }
 
 .status-label {
-  font-size: 9.5px;
+  font-size: 10px;
   color: var(--text-secondary);
   letter-spacing: 0.5px;
 }
@@ -370,14 +370,14 @@ html, body {
 }
 
 .status-value {
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 700;
   color: var(--text-main);
 }
 
 .system-id-value {
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 800;
   color: var(--primary-green);
 }
@@ -385,7 +385,7 @@ html, body {
 .clock-box {
   background: var(--panel-alt);
   border: 1px solid var(--border-color);
-  padding: 6px 14px;
+  padding: 8px 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -393,33 +393,33 @@ html, body {
 
 .clock-time {
   font-family: var(--font-mono);
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 800;
   color: var(--primary-green);
   letter-spacing: 1px;
 }
 
 .clock-utc {
-  font-size: 9px;
+  font-size: 9.5px;
   color: var(--text-secondary);
 }
 
-/* DRDO Official Logo in Top Right - LARGE & PROMINENT */
+/* DRDO Official Logo in Top Right - EXTRA LARGE & PROMINENT */
 .drdo-logo-container {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   background: var(--panel-alt);
   border: 1.5px solid var(--border-color);
-  padding: 6px 14px;
-  box-shadow: 0 0 15px rgba(0, 255, 65, 0.1), inset 0 0 10px rgba(0, 255, 65, 0.06);
+  padding: 6px 16px;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.12), inset 0 0 12px rgba(0, 255, 65, 0.08);
 }
 
 .drdo-logo-img {
-  height: 56px;
+  height: 72px;
   width: auto;
   object-fit: contain;
-  filter: drop-shadow(0 0 6px rgba(0, 255, 65, 0.45));
+  filter: drop-shadow(0 0 8px rgba(0, 255, 65, 0.5));
 }
 
 .drdo-caption {
@@ -430,18 +430,18 @@ html, body {
 
 .drdo-caption-main {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 900;
   color: var(--primary-green);
-  letter-spacing: 1.5px;
-  text-shadow: 0 0 8px rgba(0, 255, 65, 0.5);
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.6);
 }
 
 .drdo-caption-sub {
-  font-size: 9.5px;
-  font-weight: 600;
+  font-size: 10.5px;
+  font-weight: 700;
   color: var(--text-secondary);
-  letter-spacing: 0.8px;
+  letter-spacing: 1px;
 }
 
 /* ==========================================================================
@@ -464,7 +464,7 @@ html, body {
   gap: 10px;
   padding: 10px;
   overflow: hidden;
-  height: calc(100vh - 80px - 48px);
+  height: calc(100vh - 90px - 48px);
 }
 
 /* Left Column containing Radar Scope (Top) and Team (Bottom) */
@@ -485,8 +485,8 @@ html, body {
 }
 
 .radar-team-area {
-  height: 94px;
-  min-height: 94px;
+  height: 105px;
+  min-height: 105px;
   display: flex;
   flex-direction: column;
 }
@@ -699,14 +699,14 @@ html, body {
 }
 
 /* ==========================================================================
-   TEAM PANEL (Positioned Below Radar - LARGE & BOLD DESIGN)
+   TEAM PANEL (Positioned Below Radar - EXTRA LARGE & PROMINENT)
    ========================================================================== */
 .team-panel-bottom {
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 8px 14px;
+  padding: 10px 16px;
   background: var(--panel-bg);
   border: 1.5px solid var(--border-color);
 }
@@ -727,7 +727,7 @@ html, body {
 }
 
 .team-tag-label {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--text-secondary);
   letter-spacing: 1px;
@@ -735,7 +735,7 @@ html, body {
 
 .team-tag-name {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 900;
   color: var(--primary-green);
   letter-spacing: 2px;
@@ -743,8 +743,8 @@ html, body {
 }
 
 .team-division-tag {
-  font-size: 10.5px;
-  font-weight: 600;
+  font-size: 11px;
+  font-weight: 700;
   color: var(--text-secondary);
   letter-spacing: 0.8px;
 }
@@ -752,69 +752,70 @@ html, body {
 .team-bar-members {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 16px;
 }
 
 .member-bar-card {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   background: var(--panel-alt);
-  border: 1px solid var(--border-color);
-  padding: 8px 14px;
-  box-shadow: inset 0 0 8px rgba(0, 255, 65, 0.04);
+  border: 1.5px solid var(--border-color);
+  padding: 10px 16px;
+  box-shadow: inset 0 0 10px rgba(0, 255, 65, 0.05);
 }
 
 .member-avatar-box {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
+  width: 38px;
+  height: 38px;
   background: var(--dark-green);
   border: 1.5px solid var(--primary-green);
-  border-radius: 3px;
-  box-shadow: 0 0 6px rgba(0, 255, 65, 0.3);
+  border-radius: 4px;
+  box-shadow: 0 0 8px rgba(0, 255, 65, 0.4);
 }
 
 .member-avatar-box .member-icon {
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .member-info {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 3px;
 }
 
 .member-header-line {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
 }
 
 .member-fullname {
-  font-size: 14.5px;
-  font-weight: 800;
+  font-size: 18px;
+  font-weight: 900;
   color: #FFFFFF;
-  letter-spacing: 1px;
-  text-shadow: 0 0 4px rgba(0, 255, 65, 0.4);
+  letter-spacing: 1.2px;
+  text-shadow: 0 0 6px rgba(0, 255, 65, 0.5);
 }
 
 .member-callsign-tag {
-  font-size: 10.5px;
+  font-size: 11.5px;
   font-weight: 800;
   color: var(--primary-green);
-  background: rgba(0, 255, 65, 0.12);
-  padding: 1px 5px;
+  background: rgba(0, 255, 65, 0.15);
+  padding: 2px 7px;
   border: 1px solid var(--primary-green);
 }
 
 .member-role-desc {
-  font-size: 10px;
-  font-weight: 600;
-  color: var(--text-secondary);
-  letter-spacing: 0.5px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--active-green);
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 /* ==========================================================================

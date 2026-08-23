@@ -8,8 +8,8 @@ export const PROJECT_CONFIG: ProjectMeta = {
   systemId: 'RDR-01',
   version: 'v2.4.0-SEC',
   team: [
-    { role: 'HARDWARE & EMBEDDED SYSTEMS', name: 'PIYUSH SUTHAR', callsign: 'LEAD-01' },
-    { role: 'SOFTWARE & CYBER TELEMETRY', name: 'RONAK SINGH', callsign: 'DEV-02' },
+    { role: 'CLASS 11TH SCI', name: 'PIYUSH SUTHAR', callsign: 'LEAD-01' },
+    { role: 'CLASS 11TH SCI', name: 'RONAK SINGH', callsign: 'DEV-02' },
   ],
 };
 
