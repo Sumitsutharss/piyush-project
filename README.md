@@ -35,16 +35,24 @@ Arduino sketch is available in [`arduino/radar_sensor.ino`](arduino/radar_sensor
 
 ## 🚀 Getting Started
 
-### 1. Install Dependencies
-```bash
-npm install
+### ⚡ Option A — Easiest: 1-Click Launcher (No VS Code Needed)
+Simply **double-click** the file:
 ```
+START_RADAR_X.bat
+```
+*(This automatically sets up everything, starts the server, and opens your browser directly to the dashboard!)*
 
-### 2. Start Local Development Server
+---
+
+### 💻 Option B — Manual Launch
 ```bash
+# 1. Install Dependencies (first time only)
+npm install
+
+# 2. Start Dashboard
 npm run dev
 ```
-Open `http://localhost:5173/` in Chrome or Edge.
+Open `http://localhost:5173/` in Google Chrome or Microsoft Edge.
 
 ### 3. Connect Arduino
 1. Flash your Arduino with the provided sketch.
