@@ -33,24 +33,8 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="header-container">
-      {/* Top Left: Organization & Project Branding */}
+      {/* Top Left: Project Identity */}
       <div className="header-left">
-        <div className="drdo-badge">
-          <div className="drdo-emblem">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <polygon points="12 2 2 7 12 12 22 7 12 2" />
-              <polyline points="2 17 12 22 22 17" />
-              <polyline points="2 12 12 17 22 12" />
-            </svg>
-          </div>
-          <div className="drdo-text-group">
-            <span className="drdo-title">{PROJECT_CONFIG.org} // INTERFACE</span>
-            <span className="drdo-sub">DEFENCE R&D CO-ORDINATION</span>
-          </div>
-        </div>
-
-        <div className="header-divider"></div>
-
         <div className="project-title-group">
           <div className="project-headline">
             <h1 className="project-name">{PROJECT_CONFIG.name}</h1>
@@ -63,7 +47,7 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
       </div>
 
-      {/* Top Right: Real-time Telemetry Status & Clock */}
+      {/* Top Right: DRDO Official Logo & Telemetry Status & Clock */}
       <div className="header-right">
         <div className="status-item">
           <span className="status-label">SYS STATUS</span>
@@ -89,6 +73,19 @@ export const Header: React.FC<HeaderProps> = ({
         <div className="clock-box">
           <span className="clock-time">{timeStr || '00:00:00'}</span>
           <span className="clock-utc">LOCAL HUD</span>
+        </div>
+
+        {/* DRDO Official Logo Area in Top Right */}
+        <div className="drdo-logo-container" title="DRDO // Defence Research and Development Organisation">
+          <img
+            src="/drdo-logo.png"
+            alt="DRDO Official Logo"
+            className="drdo-logo-img"
+          />
+          <div className="drdo-caption">
+            <span className="drdo-caption-main">DRDO</span>
+            <span className="drdo-caption-sub">DEFENCE R&amp;D</span>
+          </div>
         </div>
       </div>
     </header>

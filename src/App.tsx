@@ -79,23 +79,25 @@ export const App: React.FC = () => {
 
           {/* Main 16:9 Dashboard Grid */}
           <main className="dashboard-grid">
-            {/* Primary Radar Scope (Dominant Center Area) */}
-            <section className="main-radar-area">
-              <RadarScope
-                currentAngle={currentAngle}
-                sweepHistory={sweepHistory}
-                activeTrack={activeTrack}
-                allTracks={allTracks}
-                isPaused={isPaused}
-              />
+            {/* Left Column: Dominant Radar Scope & Mission Team below it */}
+            <section className="left-console-column">
+              <div className="main-radar-area">
+                <RadarScope
+                  currentAngle={currentAngle}
+                  sweepHistory={sweepHistory}
+                  activeTrack={activeTrack}
+                  allTracks={allTracks}
+                  isPaused={isPaused}
+                />
+              </div>
+
+              {/* Team Panel directly below Radar */}
+              <div className="radar-team-area">
+                <TeamPanel />
+              </div>
             </section>
 
-            {/* Bottom Terminal Feed */}
-            <section className="bottom-terminal-area">
-              <TerminalLog logs={logs} onClear={clearLogs} />
-            </section>
-
-            {/* Right Telemetry & Credits Sidebar */}
+            {/* Right Column: Telemetry, Target Analysis & Event Logs (at the place of old team) */}
             <aside className="right-sidebar-area">
               <TargetAnalysis
                 activeTrack={activeTrack}
@@ -109,7 +111,8 @@ export const App: React.FC = () => {
                 serialStatus={serialStatus}
               />
 
-              <TeamPanel />
+              {/* Event Logs & Radar Logs */}
+              <TerminalLog logs={logs} onClear={clearLogs} />
             </aside>
           </main>
 

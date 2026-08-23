@@ -245,11 +245,11 @@ html, body {
 }
 
 /* ==========================================================================
-   HEADER COMPONENT
+   HEADER COMPONENT (Top Right DRDO Official Logo)
    ========================================================================== */
 .header-container {
-  height: 64px;
-  min-height: 64px;
+  height: 68px;
+  min-height: 68px;
   background: var(--panel-bg);
   border-bottom: 1px solid var(--border-color);
   display: flex;
@@ -266,45 +266,6 @@ html, body {
   gap: 18px;
 }
 
-.drdo-badge {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 4px 10px;
-  background: var(--panel-alt);
-  border: 1px solid var(--border-color);
-}
-
-.drdo-emblem {
-  color: var(--primary-green);
-  display: flex;
-  align-items: center;
-}
-
-.drdo-text-group {
-  display: flex;
-  flex-direction: column;
-}
-
-.drdo-title {
-  font-size: 11px;
-  font-weight: 700;
-  color: var(--primary-green);
-  letter-spacing: 0.5px;
-}
-
-.drdo-sub {
-  font-size: 8px;
-  color: var(--text-secondary);
-  letter-spacing: 0.5px;
-}
-
-.header-divider {
-  width: 1px;
-  height: 36px;
-  background: var(--border-color);
-}
-
 .project-title-group {
   display: flex;
   flex-direction: column;
@@ -313,16 +274,16 @@ html, body {
 .project-headline {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .project-name {
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 900;
   color: var(--primary-green);
   letter-spacing: 2px;
-  text-shadow: 0 0 8px rgba(0, 255, 65, 0.4);
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
 }
 
 .version-tag {
@@ -361,7 +322,7 @@ html, body {
 .header-right {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 18px;
 }
 
 .status-item {
@@ -438,8 +399,46 @@ html, body {
   color: var(--text-secondary);
 }
 
+/* DRDO Official Logo in Top Right */
+.drdo-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--panel-alt);
+  border: 1px solid var(--border-color);
+  padding: 4px 10px;
+  box-shadow: inset 0 0 8px rgba(0, 255, 65, 0.05);
+}
+
+.drdo-logo-img {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 4px rgba(0, 255, 65, 0.3));
+}
+
+.drdo-caption {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.drdo-caption-main {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--primary-green);
+  letter-spacing: 1px;
+}
+
+.drdo-caption-sub {
+  font-size: 8px;
+  color: var(--text-secondary);
+  letter-spacing: 0.5px;
+}
+
 /* ==========================================================================
-   MAIN DASHBOARD GRID LAYOUT (16:9 Optimised)
+   MAIN DASHBOARD GRID LAYOUT (16:9 Optimized)
    ========================================================================== */
 .main-console-layout {
   width: 100vw;
@@ -454,37 +453,43 @@ html, body {
 .dashboard-grid {
   flex: 1;
   display: grid;
-  grid-template-columns: 1fr 390px;
-  grid-template-rows: minmax(0, 1fr) 150px;
+  grid-template-columns: 1fr 410px;
   gap: 10px;
   padding: 10px;
   overflow: hidden;
-  height: calc(100vh - 64px - 48px);
+  height: calc(100vh - 68px - 48px);
 }
 
-.main-radar-area {
-  grid-column: 1 / 2;
-  grid-row: 1 / 2;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  min-height: 0;
-}
-
-.bottom-terminal-area {
-  grid-column: 1 / 2;
-  grid-row: 2 / 3;
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-}
-
-.right-sidebar-area {
-  grid-column: 2 / 3;
-  grid-row: 1 / 3;
+/* Left Column containing Radar Scope (Top) and Team (Bottom) */
+.left-console-column {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  height: 100%;
+  min-height: 0;
+}
+
+.main-radar-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  position: relative;
+}
+
+.radar-team-area {
+  height: 72px;
+  min-height: 72px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Right Sidebar containing Target Analysis, Telemetry, and Terminal Log (at place of old team) */
+.right-sidebar-area {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
   overflow-y: auto;
   min-height: 0;
   padding-right: 2px;
@@ -496,7 +501,7 @@ html, body {
 .panel-box {
   background: var(--panel-bg);
   border: 1px solid var(--border-color);
-  padding: 12px;
+  padding: 10px 12px;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -532,8 +537,8 @@ html, body {
   justify-content: space-between;
   align-items: center;
   border-bottom: 1px solid var(--border-color);
-  padding-bottom: 8px;
-  margin-bottom: 10px;
+  padding-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .panel-title-wrapper {
@@ -568,13 +573,14 @@ html, body {
   border: 1px solid var(--border-color);
   position: relative;
   overflow: hidden;
+  height: 100%;
 }
 
 .scope-top-bar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 8px 16px;
+  padding: 6px 14px;
   background: var(--panel-alt);
   border-bottom: 1px solid var(--border-color);
   z-index: 5;
@@ -604,7 +610,7 @@ html, body {
 .scope-controls {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
 }
 
 .control-label {
@@ -619,7 +625,7 @@ html, body {
   color: var(--text-secondary);
   font-family: var(--font-mono);
   font-size: 10px;
-  padding: 3px 7px;
+  padding: 3px 6px;
   cursor: pointer;
   transition: all 0.15s;
 }
@@ -685,6 +691,111 @@ html, body {
 }
 
 /* ==========================================================================
+   TEAM PANEL (Positioned Below Radar)
+   ========================================================================== */
+.team-panel-bottom {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8px 12px;
+  background: var(--panel-bg);
+}
+
+.team-bar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.team-badge-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.team-tag-label {
+  font-size: 9px;
+  color: var(--text-secondary);
+}
+
+.team-tag-name {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 900;
+  color: var(--primary-green);
+  letter-spacing: 1.5px;
+  text-shadow: 0 0 6px rgba(0, 255, 65, 0.4);
+}
+
+.team-division-tag {
+  font-size: 9px;
+  color: var(--text-secondary);
+  letter-spacing: 0.5px;
+}
+
+.team-bar-members {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.member-bar-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--panel-alt);
+  border: 1px solid var(--border-color);
+  padding: 5px 10px;
+}
+
+.member-avatar-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  background: var(--dark-green);
+  border: 1px solid var(--muted-green);
+  border-radius: 2px;
+}
+
+.member-avatar-box .member-icon {
+  font-size: 11px;
+}
+
+.member-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.member-header-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.member-fullname {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-main);
+  letter-spacing: 0.5px;
+}
+
+.member-callsign-tag {
+  font-size: 8px;
+  color: var(--primary-green);
+}
+
+.member-role-desc {
+  font-size: 8.5px;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
    TARGET ANALYSIS PANEL
    ========================================================================== */
 .target-analysis-panel {
@@ -720,14 +831,14 @@ html, body {
 .target-data-grid {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
 }
 
 .data-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 3px 0;
+  padding: 2px 0;
   border-bottom: 1px dashed rgba(18, 59, 35, 0.5);
 }
 
@@ -737,7 +848,7 @@ html, body {
 }
 
 .data-value {
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 600;
   color: var(--text-main);
 }
@@ -763,13 +874,13 @@ html, body {
 }
 
 .target-lock-card {
-  margin-top: 10px;
-  padding: 10px;
+  margin-top: 8px;
+  padding: 8px;
   background: var(--panel-alt);
   border: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
 }
 
 .target-lock-card.lock-engaged {
@@ -799,8 +910,8 @@ html, body {
 }
 
 .reticle-circle {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
   border: 1px solid var(--warning-red);
   border-radius: 50%;
   display: flex;
@@ -810,8 +921,8 @@ html, body {
 }
 
 .inner-pulse {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
   background: var(--warning-red);
   border-radius: 50%;
   animation: ping 1s infinite;
@@ -829,13 +940,13 @@ html, body {
 
 .lock-id {
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 900;
   color: var(--warning-red);
 }
 
 .lock-coords {
-  font-size: 11px;
+  font-size: 10.5px;
   color: var(--text-main);
 }
 
@@ -845,18 +956,19 @@ html, body {
 .telemetry-panel {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
+  flex-shrink: 0;
 }
 
 .telemetry-section {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 
 .section-header {
   border-bottom: 1px solid var(--border-color);
-  padding-bottom: 4px;
+  padding-bottom: 3px;
 }
 
 .section-title {
@@ -869,12 +981,12 @@ html, body {
 .spec-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 6px;
+  gap: 5px;
 }
 
 .spec-item {
   background: var(--panel-alt);
-  padding: 5px 8px;
+  padding: 4px 6px;
   border: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
@@ -886,7 +998,7 @@ html, body {
 }
 
 .spec-val {
-  font-size: 10px;
+  font-size: 9.5px;
   font-weight: 600;
   color: var(--text-main);
   white-space: nowrap;
@@ -897,20 +1009,20 @@ html, body {
 .health-grid {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 
 .health-row {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 10px;
-  padding: 2px 0;
+  gap: 6px;
+  font-size: 9.5px;
+  padding: 1px 0;
 }
 
 .health-dot {
-  width: 6px;
-  height: 6px;
+  width: 5px;
+  height: 5px;
   border-radius: 50%;
 }
 
@@ -936,13 +1048,13 @@ html, body {
 .tech-telemetry-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 6px;
+  gap: 5px;
 }
 
 .tech-stat-card {
   background: var(--panel-alt);
   border: 1px solid var(--border-color);
-  padding: 6px 8px;
+  padding: 4px 6px;
   display: flex;
   flex-direction: column;
 }
@@ -954,27 +1066,29 @@ html, body {
 
 .stat-val {
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--primary-green);
 }
 
 .stat-unit {
-  font-size: 9px;
+  font-size: 8.5px;
   color: var(--text-secondary);
   font-weight: normal;
 }
 
 /* ==========================================================================
-   TERMINAL / EVENT LOG
+   TERMINAL / EVENT LOG (At the place of old team panel)
    ========================================================================== */
 .terminal-log-panel {
   flex: 1;
-  min-height: 0;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
 }
 
 .terminal-header {
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .terminal-title-group {
@@ -991,7 +1105,7 @@ html, body {
 .terminal-actions {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .log-counter {
@@ -1004,7 +1118,7 @@ html, body {
   border: none;
   color: var(--text-secondary);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 9.5px;
   cursor: pointer;
 }
 
@@ -1016,29 +1130,30 @@ html, body {
   flex: 1;
   overflow-y: auto;
   font-family: var(--font-terminal);
-  font-size: 11px;
-  line-height: 1.5;
+  font-size: 10.5px;
+  line-height: 1.45;
   display: flex;
   flex-direction: column;
   gap: 2px;
   padding-right: 4px;
+  max-height: 200px;
 }
 
 .terminal-entry {
   display: flex;
   align-items: baseline;
-  gap: 8px;
+  gap: 6px;
   white-space: nowrap;
 }
 
 .entry-time {
   color: var(--text-secondary);
-  font-size: 10px;
+  font-size: 9.5px;
 }
 
 .entry-tag {
   font-weight: 700;
-  font-size: 10px;
+  font-size: 9.5px;
 }
 
 .entry-tag.log-rx {
@@ -1072,99 +1187,6 @@ html, body {
   font-style: italic;
   padding: 12px 0;
   text-align: center;
-}
-
-/* ==========================================================================
-   TEAM PANEL
-   ========================================================================== */
-.team-panel {
-  flex-shrink: 0;
-}
-
-.team-header {
-  margin-bottom: 8px;
-}
-
-.team-org-tag {
-  font-size: 9px;
-  color: var(--text-secondary);
-  background: var(--panel-alt);
-  padding: 2px 6px;
-  border: 1px solid var(--border-color);
-}
-
-.team-body {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.team-meta-row {
-  display: flex;
-  justify-content: space-between;
-  font-size: 10px;
-}
-
-.team-meta-label {
-  color: var(--text-secondary);
-}
-
-.team-meta-val {
-  color: var(--text-main);
-  font-weight: 600;
-}
-
-.highlight-green {
-  color: var(--primary-green);
-}
-
-.team-divider {
-  height: 1px;
-  background: var(--border-color);
-  margin: 4px 0;
-}
-
-.team-members-header {
-  font-size: 9px;
-  font-weight: 700;
-  color: var(--text-secondary);
-  letter-spacing: 0.5px;
-}
-
-.team-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px;
-}
-
-.member-card {
-  background: var(--panel-alt);
-  border: 1px solid var(--border-color);
-  padding: 4px 6px;
-  display: flex;
-  flex-direction: column;
-}
-
-.member-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.member-name {
-  font-size: 10px;
-  font-weight: 700;
-  color: var(--text-main);
-}
-
-.member-callsign {
-  font-size: 8px;
-  color: var(--primary-green);
-}
-
-.member-role {
-  font-size: 8px;
-  color: var(--text-secondary);
 }
 
 /* ==========================================================================
@@ -1294,38 +1316,42 @@ html, body {
 }
 
 /* ==========================================================================
-   RESPONSIVE LAYOUT ADJUSTMENTS (1600x900 & 1366x768)
+   RESPONSIVE LAYOUT ADJUSTMENTS
    ========================================================================== */
 @media (max-width: 1400px) {
   .dashboard-grid {
-    grid-template-columns: 1fr 320px;
-    grid-template-rows: 1fr 160px;
+    grid-template-columns: 1fr 340px;
     gap: 8px;
     padding: 8px;
   }
   .header-container {
-    height: 54px;
+    height: 58px;
     padding: 0 12px;
   }
   .project-name {
-    font-size: 16px;
+    font-size: 18px;
+  }
+  .drdo-logo-img {
+    height: 32px;
+  }
+  .team-bar-members {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
   }
 }
 
 @media (max-height: 800px) {
-  .dashboard-grid {
-    grid-template-rows: 1fr 140px;
-  }
   .header-container {
-    height: 50px;
+    height: 52px;
+  }
+  .radar-team-area {
+    height: 64px;
+    min-height: 64px;
   }
   .control-bar-container {
     height: 42px;
   }
-  .spec-grid, .tech-telemetry-grid, .team-grid {
-    gap: 4px;
-  }
   .panel-box {
-    padding: 8px;
+    padding: 6px 8px;
   }
 }

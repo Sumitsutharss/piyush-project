@@ -4,21 +4,19 @@ export const PROJECT_CONFIG: ProjectMeta = {
   name: 'RADAR-X',
   subtitle: 'AUTONOMOUS OBJECT DETECTION SYSTEM',
   org: 'DRDO',
-  division: 'C³ STUDIOS // SENSOR SYSTEMS DIVISION',
+  division: 'TEAM RADARX // DEFENSE LABS',
   systemId: 'RDR-01',
   version: 'v2.4.0-SEC',
   team: [
-    { role: 'SYSTEM ARCHITECT', name: 'LEAD ENGINEER', callsign: 'PHANTOM-1' },
-    { role: 'EMBEDDED HARDWARE', name: 'MEMBER 01', callsign: 'NEXUS-02' },
-    { role: 'FIRMWARE & SENSORS', name: 'MEMBER 02', callsign: 'RADAR-03' },
-    { role: 'CYBER TELEMETRY', name: 'MEMBER 03', callsign: 'CYBER-04' },
+    { role: 'HARDWARE & EMBEDDED SYSTEMS', name: 'PIYUSH SUTHAR', callsign: 'LEAD-01' },
+    { role: 'SOFTWARE & CYBER TELEMETRY', name: 'RONAK SINGH', callsign: 'DEV-02' },
   ],
 };
 
 export const RADAR_SETTINGS = {
   maxRangeCm: 400,        // HC-SR04 maximum theoretical range
-  displayRangeCm: 50,     // Tactical scope display zoom range (default 50cm for desktop table test)
-  detectionThresholdCm: 45,// Objects closer than 45cm trigger active TARGET ACQUIRED
+  displayRangeCm: 40,     // Tactical scope display zoom range (default 40cm matching physical sensor setup)
+  detectionThresholdCm: 40,// Objects closer than 40cm trigger active TARGET ACQUIRED
   historyPointsMax: 180,  // Keep full sweep history (180 points for 0-180 deg)
   targetLockThresholdHits: 2, // Consecutive hits to lock
   targetTimeoutMs: 3500,  // Target fades after 3.5 seconds of no detection at that angle
