@@ -61,12 +61,13 @@ export const RadarScope: React.FC<RadarScopeProps> = ({
       ctx.fillRect(0, 0, width, height);
 
       // Radar dimensions:
-      // Scope center is located at bottom-center of the radar area for optimal 0°-180° semi-circular display,
-      // or slightly raised so the origin and degree markings fit comfortably.
-      const padding = 35;
+      // Maximize radar radius to fill the available canvas space
+      const sidePadding = 30;
+      const bottomPadding = 24;
+      const topPadding = 25;
       const centerX = width / 2;
-      const centerY = height - padding - 20;
-      const radius = Math.min(centerX - padding, centerY - padding);
+      const centerY = height - bottomPadding;
+      const radius = Math.max(20, Math.min((width - sidePadding * 2) / 2, height - bottomPadding - topPadding));
 
       if (radius <= 10) {
         ctx.restore();
@@ -78,7 +79,7 @@ export const RadarScope: React.FC<RadarScopeProps> = ({
       // 2. Draw Scope Background Arc (0° to 180° top semi-circle)
       ctx.beginPath();
       ctx.arc(centerX, centerY, radius, Math.PI, 0, false);
-      ctx.fillStyle = 'rgba(7, 16, 11, 0.7)';
+      ctx.fillStyle = 'rgba(7, 16, 11, 0.75)';
       ctx.fill();
       ctx.strokeStyle = '#123B23';
       ctx.lineWidth = 2;
@@ -121,12 +122,12 @@ export const RadarScope: React.FC<RadarScopeProps> = ({
         ctx.stroke();
 
         // Outer angle labels
-        const labelRadius = radius + 18;
+        const labelRadius = radius + 15;
         const labelX = centerX + labelRadius * Math.cos(Math.PI - rad);
         const labelY = centerY - labelRadius * Math.sin(Math.PI - rad);
 
         ctx.fillStyle = deg === 90 ? '#00FF41' : '#6E9B7D';
-        ctx.font = '11px "Share Tech Mono", monospace';
+        ctx.font = '10.5px "Share Tech Mono", monospace';
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(formatAngle(deg), labelX, labelY);
@@ -136,7 +137,7 @@ export const RadarScope: React.FC<RadarScopeProps> = ({
       for (let deg = 0; deg <= 180; deg += 5) {
         const rad = (deg * Math.PI) / 180;
         const isMajor = deg % 15 === 0;
-        const tickInner = radius - (isMajor ? 8 : 4);
+        const tickInner = radius - (isMajor ? 7 : 3.5);
         const x1 = centerX + tickInner * Math.cos(Math.PI - rad);
         const y1 = centerY - tickInner * Math.sin(Math.PI - rad);
         const x2 = centerX + radius * Math.cos(Math.PI - rad);
@@ -291,31 +292,31 @@ export const RadarScope: React.FC<RadarScopeProps> = ({
 
       // 8. Radar Center Origin Marker
       ctx.beginPath();
-      ctx.arc(centerX, centerY, 6, 0, Math.PI * 2);
+      ctx.arc(centerX, centerY, 5, 0, Math.PI * 2);
       ctx.fillStyle = '#00FF41';
       ctx.fill();
 
       ctx.beginPath();
-      ctx.arc(centerX, centerY, 12, 0, Math.PI * 2);
+      ctx.arc(centerX, centerY, 10, 0, Math.PI * 2);
       ctx.strokeStyle = '#00C853';
       ctx.lineWidth = 1.5;
       ctx.stroke();
 
       // Crosshair lines at origin
       ctx.beginPath();
-      ctx.moveTo(centerX - 18, centerY);
-      ctx.lineTo(centerX + 18, centerY);
-      ctx.moveTo(centerX, centerY - 18);
-      ctx.lineTo(centerX, centerY + 18);
+      ctx.moveTo(centerX - 14, centerY);
+      ctx.lineTo(centerX + 14, centerY);
+      ctx.moveTo(centerX, centerY - 14);
+      ctx.lineTo(centerX, centerY);
       ctx.strokeStyle = 'rgba(0, 255, 65, 0.7)';
       ctx.lineWidth = 1;
       ctx.stroke();
 
-      // 9. Origin Label
-      ctx.fillStyle = '#6E9B7D';
+      // 9. Origin Label (compact, clean placement)
+      ctx.fillStyle = 'rgba(110, 155, 125, 0.85)';
       ctx.font = '9px "Share Tech Mono", monospace';
       ctx.textAlign = 'center';
-      ctx.fillText('HC-SR04 ORIGIN (0,0)', centerX, centerY + 22);
+      ctx.fillText('HC-SR04 (0,0)', centerX, centerY - 15);
 
       ctx.restore();
 
