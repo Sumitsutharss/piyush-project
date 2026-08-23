@@ -7,7 +7,7 @@ interface BootSequenceProps {
 }
 
 const BOOT_LINES = [
-  { text: 'C³ STUDIOS', delay: 150, highlight: true },
+  { text: 'TEAM RADARX', delay: 150, highlight: true },
   { text: 'SENSOR SYSTEMS DIVISION // DEFENSE LABS', delay: 350 },
   { text: '------------------------------------------------', delay: 500 },
   { text: '> INITIALIZING RADAR-X SYSTEM CORE...', delay: 750 },

@@ -63,5 +63,5 @@ npm run build
 
 ## 🛡 Credits
 - **Organization**: DRDO // Project Interface
-- **Division**: C³ STUDIOS // Sensor Systems Division
+- **Division**: TEAM RADARX // Sensor Systems Division
 - **Repository**: [Sumitsutharss/radarx](https://github.com/Sumitsutharss/radarx)
